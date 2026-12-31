@@ -1,0 +1,3 @@
+MotorStatus motor1
+MotorStatus motor2
+bool command_timeout
